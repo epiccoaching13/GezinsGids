@@ -1,0 +1,506 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		395418D4580FE35C0AF620ED /* GezinsGidsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85E2634260936491E3F5FF5A /* GezinsGidsApp.swift */; };
+		45FDF022B4CDB2D375EF0AD2 /* BulletinNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 615D6D3CF08F117FEAD36128 /* BulletinNote.swift */; };
+		038DB73F6BBC8E93D1A6538E /* CalendarEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D6C0964B092D376F052CADA /* CalendarEvent.swift */; };
+		6ECEF86639546AECD46ACCD6 /* DinnerPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5ED98C01BCF83E451DEF7C /* DinnerPlan.swift */; };
+		2C92579AD525D607450A0F27 /* FamilyMember.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDA6672FD2BF5CEB1585CAC1 /* FamilyMember.swift */; };
+		83E41DEC46785F3BBDC433C9 /* DateUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F43F700AB4BCACF93DA86B4 /* DateUtilities.swift */; };
+		7FE2C5EC33D9CD6D534B1D7E /* EventKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01655A411D6CDB3FB758F6A1 /* EventKitService.swift */; };
+		5DB4ABAF2BB48302E3527418 /* EventScheduleEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED006D4053AE61A49F8CC988 /* EventScheduleEngine.swift */; };
+		2427CAD2C3FDC84D655C6D4A /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A7C46F6D85D4EA4236C4DF3 /* NotificationService.swift */; };
+		24DE6787C3F609DF36E3F81D /* SampleDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A7D9422FB15DB2898AC733 /* SampleDataSeeder.swift */; };
+		7FA83CC7C4387BE91E7CC433 /* VPROTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2929808ED918B0D0D75F721F /* VPROTheme.swift */; };
+		061AEC8E42E3DA7595B980CB /* VPROComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05007CD79CB2F3E144E62047 /* VPROComponents.swift */; };
+		B5DA5D882622188533E07D54 /* GezinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78392F0379E3FFF463890C26 /* GezinView.swift */; };
+		09693A1E09A2040EA1D4FFB5 /* MaandbladView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F2B71B801D95AD2D2E198C7 /* MaandbladView.swift */; };
+		FCC254559DE9A08A69809372 /* PrikbordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E31C1D465D35F16BB8ADCE3A /* PrikbordView.swift */; };
+		862AF8A1B7444AD1A69999E1 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77D19FF8570DD54DF3B50A8A /* RootTabView.swift */; };
+		7633D8EF0532085715647ED1 /* EventDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110BA220042874283FCA46D9 /* EventDetailSheet.swift */; };
+		E7465852F3C1487162E98BC4 /* EventEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26C21B0207298C70AF4BFD2F /* EventEditorSheet.swift */; };
+		BFFB3092D5CEE835CF66FB37 /* SpoorboekjeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9D0598C0B2D9EA2F2E64561 /* SpoorboekjeView.swift */; };
+		479379CD0C8CB8A7DBD3FBC3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B33203477CE160C7C6AEE348 /* Assets.xcassets */; };
+		1905ED16CE0332EC151241AE /* GezinsGidsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74AB8E93B0A72AF1C8DDF01A /* GezinsGidsTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		47BD8EEF470CA521194C3011 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FB3A275637933457AED99D79 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6F581661271EA50EA9F6411E;
+			remoteInfo = GezinsGids;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		85E2634260936491E3F5FF5A /* GezinsGidsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GezinsGidsApp.swift"; sourceTree = "<group>"; };
+		615D6D3CF08F117FEAD36128 /* BulletinNote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BulletinNote.swift"; sourceTree = "<group>"; };
+		7D6C0964B092D376F052CADA /* CalendarEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CalendarEvent.swift"; sourceTree = "<group>"; };
+		BE5ED98C01BCF83E451DEF7C /* DinnerPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DinnerPlan.swift"; sourceTree = "<group>"; };
+		BDA6672FD2BF5CEB1585CAC1 /* FamilyMember.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FamilyMember.swift"; sourceTree = "<group>"; };
+		7F43F700AB4BCACF93DA86B4 /* DateUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateUtilities.swift"; sourceTree = "<group>"; };
+		01655A411D6CDB3FB758F6A1 /* EventKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EventKitService.swift"; sourceTree = "<group>"; };
+		ED006D4053AE61A49F8CC988 /* EventScheduleEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EventScheduleEngine.swift"; sourceTree = "<group>"; };
+		1A7C46F6D85D4EA4236C4DF3 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotificationService.swift"; sourceTree = "<group>"; };
+		82A7D9422FB15DB2898AC733 /* SampleDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SampleDataSeeder.swift"; sourceTree = "<group>"; };
+		2929808ED918B0D0D75F721F /* VPROTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VPROTheme.swift"; sourceTree = "<group>"; };
+		05007CD79CB2F3E144E62047 /* VPROComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VPROComponents.swift"; sourceTree = "<group>"; };
+		78392F0379E3FFF463890C26 /* GezinView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GezinView.swift"; sourceTree = "<group>"; };
+		0F2B71B801D95AD2D2E198C7 /* MaandbladView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MaandbladView.swift"; sourceTree = "<group>"; };
+		E31C1D465D35F16BB8ADCE3A /* PrikbordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PrikbordView.swift"; sourceTree = "<group>"; };
+		77D19FF8570DD54DF3B50A8A /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootTabView.swift"; sourceTree = "<group>"; };
+		110BA220042874283FCA46D9 /* EventDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EventDetailSheet.swift"; sourceTree = "<group>"; };
+		26C21B0207298C70AF4BFD2F /* EventEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EventEditorSheet.swift"; sourceTree = "<group>"; };
+		B9D0598C0B2D9EA2F2E64561 /* SpoorboekjeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpoorboekjeView.swift"; sourceTree = "<group>"; };
+		B33203477CE160C7C6AEE348 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		30B92A052CC91EB8C1670FE1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		74AB8E93B0A72AF1C8DDF01A /* GezinsGidsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GezinsGidsTests.swift"; sourceTree = "<group>"; };
+		2BF5D7846786A82FA0E8CB82 /* GezinsGids.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GezinsGids.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4468C881C6C82D93D6856AC9 /* GezinsGidsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GezinsGidsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6EFAB1ECC0D092E20FE51FCD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		54AB89D79F92BD2966E41BD8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4B728FBA13701BBB52B504EE = {
+			isa = PBXGroup;
+			children = (
+				BB5D8E872B7D45C0EFD70B64 /* GezinsGids */,
+				41D577FF621365222E446BBB /* GezinsGidsTests */,
+				2F3A6B1E78F896718625FF06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2BF5D7846786A82FA0E8CB82 /* GezinsGids.app */,
+				4468C881C6C82D93D6856AC9 /* GezinsGidsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BB5D8E872B7D45C0EFD70B64 /* GezinsGids */ = {
+			isa = PBXGroup;
+			children = (
+				A1C86A29E589D48EC70B6A32 /* Models */,
+				609874F33224C0C09F1FEE42 /* Services */,
+				30E55226AA05E8C3B80D9DCF /* Theme */,
+				38DF21AEF4612506D6BE5CBE /* Views */,
+				B33203477CE160C7C6AEE348 /* Assets.xcassets */,
+				85E2634260936491E3F5FF5A /* GezinsGidsApp.swift */,
+				30B92A052CC91EB8C1670FE1 /* Info.plist */,
+			);
+			path = "GezinsGids";
+			sourceTree = "<group>";
+		};
+		A1C86A29E589D48EC70B6A32 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				615D6D3CF08F117FEAD36128 /* BulletinNote.swift */,
+				7D6C0964B092D376F052CADA /* CalendarEvent.swift */,
+				BE5ED98C01BCF83E451DEF7C /* DinnerPlan.swift */,
+				BDA6672FD2BF5CEB1585CAC1 /* FamilyMember.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		609874F33224C0C09F1FEE42 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				7F43F700AB4BCACF93DA86B4 /* DateUtilities.swift */,
+				01655A411D6CDB3FB758F6A1 /* EventKitService.swift */,
+				ED006D4053AE61A49F8CC988 /* EventScheduleEngine.swift */,
+				1A7C46F6D85D4EA4236C4DF3 /* NotificationService.swift */,
+				82A7D9422FB15DB2898AC733 /* SampleDataSeeder.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		30E55226AA05E8C3B80D9DCF /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				2929808ED918B0D0D75F721F /* VPROTheme.swift */,
+			);
+			path = "Theme";
+			sourceTree = "<group>";
+		};
+		38DF21AEF4612506D6BE5CBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				950A2D373B2809B658DC7F2E /* Components */,
+				C18EDAF19EA8D1E7C73DF9EE /* Gezin */,
+				B3E91C0D3D8BDCBC6819F5F1 /* Maandblad */,
+				44305D006CA3A8778ABDC651 /* Prikbord */,
+				31957C81BA6A73669686160E /* Sheets */,
+				8F4097296B33E0731F63F15A /* Spoorboekje */,
+				77D19FF8570DD54DF3B50A8A /* RootTabView.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		950A2D373B2809B658DC7F2E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				05007CD79CB2F3E144E62047 /* VPROComponents.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		C18EDAF19EA8D1E7C73DF9EE /* Gezin */ = {
+			isa = PBXGroup;
+			children = (
+				78392F0379E3FFF463890C26 /* GezinView.swift */,
+			);
+			path = "Gezin";
+			sourceTree = "<group>";
+		};
+		B3E91C0D3D8BDCBC6819F5F1 /* Maandblad */ = {
+			isa = PBXGroup;
+			children = (
+				0F2B71B801D95AD2D2E198C7 /* MaandbladView.swift */,
+			);
+			path = "Maandblad";
+			sourceTree = "<group>";
+		};
+		44305D006CA3A8778ABDC651 /* Prikbord */ = {
+			isa = PBXGroup;
+			children = (
+				E31C1D465D35F16BB8ADCE3A /* PrikbordView.swift */,
+			);
+			path = "Prikbord";
+			sourceTree = "<group>";
+		};
+		31957C81BA6A73669686160E /* Sheets */ = {
+			isa = PBXGroup;
+			children = (
+				110BA220042874283FCA46D9 /* EventDetailSheet.swift */,
+				26C21B0207298C70AF4BFD2F /* EventEditorSheet.swift */,
+			);
+			path = "Sheets";
+			sourceTree = "<group>";
+		};
+		8F4097296B33E0731F63F15A /* Spoorboekje */ = {
+			isa = PBXGroup;
+			children = (
+				B9D0598C0B2D9EA2F2E64561 /* SpoorboekjeView.swift */,
+			);
+			path = "Spoorboekje";
+			sourceTree = "<group>";
+		};
+		41D577FF621365222E446BBB /* GezinsGidsTests */ = {
+			isa = PBXGroup;
+			children = (
+				74AB8E93B0A72AF1C8DDF01A /* GezinsGidsTests.swift */,
+			);
+			path = GezinsGidsTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6F581661271EA50EA9F6411E /* GezinsGids */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "GezinsGids" */;
+			buildPhases = (
+				4821909E9BF9E73E471FEA84 /* Sources */,
+				6EFAB1ECC0D092E20FE51FCD /* Frameworks */,
+				F667297ED3AB90EAC07798D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GezinsGids;
+			productName = GezinsGids;
+			productReference = 2BF5D7846786A82FA0E8CB82 /* GezinsGids.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8951113A1335EC61B05F7A08 /* GezinsGidsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5A230C5C352779E4F6499D2 /* Build configuration list for PBXNativeTarget "GezinsGidsTests" */;
+			buildPhases = (
+				BDA9E329ACCE0E746140CA84 /* Sources */,
+				54AB89D79F92BD2966E41BD8 /* Frameworks */,
+				25B7C02526925672442B0E39 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E8BF4688BD4574F0C84CED50 /* PBXTargetDependency */,
+			);
+			name = GezinsGidsTests;
+			productName = GezinsGidsTests;
+			productReference = 4468C881C6C82D93D6856AC9 /* GezinsGidsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FB3A275637933457AED99D79 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					6F581661271EA50EA9F6411E = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					8951113A1335EC61B05F7A08 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 6F581661271EA50EA9F6411E;
+					};
+				};
+			};
+			buildConfigurationList = 7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "GezinsGids" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = nl;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				nl,
+				en,
+				Base,
+			);
+			mainGroup = 4B728FBA13701BBB52B504EE;
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6F581661271EA50EA9F6411E /* GezinsGids */,
+				8951113A1335EC61B05F7A08 /* GezinsGidsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F667297ED3AB90EAC07798D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				479379CD0C8CB8A7DBD3FBC3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25B7C02526925672442B0E39 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4821909E9BF9E73E471FEA84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				395418D4580FE35C0AF620ED /* GezinsGidsApp.swift in Sources */,
+				45FDF022B4CDB2D375EF0AD2 /* BulletinNote.swift in Sources */,
+				038DB73F6BBC8E93D1A6538E /* CalendarEvent.swift in Sources */,
+				6ECEF86639546AECD46ACCD6 /* DinnerPlan.swift in Sources */,
+				2C92579AD525D607450A0F27 /* FamilyMember.swift in Sources */,
+				83E41DEC46785F3BBDC433C9 /* DateUtilities.swift in Sources */,
+				7FE2C5EC33D9CD6D534B1D7E /* EventKitService.swift in Sources */,
+				5DB4ABAF2BB48302E3527418 /* EventScheduleEngine.swift in Sources */,
+				2427CAD2C3FDC84D655C6D4A /* NotificationService.swift in Sources */,
+				24DE6787C3F609DF36E3F81D /* SampleDataSeeder.swift in Sources */,
+				7FA83CC7C4387BE91E7CC433 /* VPROTheme.swift in Sources */,
+				061AEC8E42E3DA7595B980CB /* VPROComponents.swift in Sources */,
+				B5DA5D882622188533E07D54 /* GezinView.swift in Sources */,
+				09693A1E09A2040EA1D4FFB5 /* MaandbladView.swift in Sources */,
+				FCC254559DE9A08A69809372 /* PrikbordView.swift in Sources */,
+				862AF8A1B7444AD1A69999E1 /* RootTabView.swift in Sources */,
+				7633D8EF0532085715647ED1 /* EventDetailSheet.swift in Sources */,
+				E7465852F3C1487162E98BC4 /* EventEditorSheet.swift in Sources */,
+				BFFB3092D5CEE835CF66FB37 /* SpoorboekjeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDA9E329ACCE0E746140CA84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1905ED16CE0332EC151241AE /* GezinsGidsTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E8BF4688BD4574F0C84CED50 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6F581661271EA50EA9F6411E /* GezinsGids */;
+			targetProxy = 47BD8EEF470CA521194C3011 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		969595A508627F35A110362C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4C95F91A6D5CD87BB5DB8FDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C0DD1C3E4BFC124D878FE440 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GezinsGids/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nl.gezinsgids.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		699FCDBED06EC64C8A6B513F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GezinsGids/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nl.gezinsgids.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		B1F05F06510EE3683971BC0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nl.gezinsgids.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GezinsGids.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GezinsGids";
+			};
+			name = Debug;
+		};
+		D7748B0D11C986601399B73D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nl.gezinsgids.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GezinsGids.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GezinsGids";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "GezinsGids" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				969595A508627F35A110362C /* Debug */,
+				4C95F91A6D5CD87BB5DB8FDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "GezinsGids" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0DD1C3E4BFC124D878FE440 /* Debug */,
+				699FCDBED06EC64C8A6B513F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E5A230C5C352779E4F6499D2 /* Build configuration list for PBXNativeTarget "GezinsGidsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1F05F06510EE3683971BC0B /* Debug */,
+				D7748B0D11C986601399B73D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FB3A275637933457AED99D79 /* Project object */;
+}
