@@ -48,7 +48,7 @@ final class GezinsGidsTests: XCTestCase {
 
     func testMemberFilteringPreservesWholeFamilyEvents() {
         let papaID = UUID()
-        let lotteID = UUID()
+        let fienID = UUID()
         let day = cal.date(from: DateComponents(year: 2026, month: 12, day: 28, hour: 18, minute: 0))!
 
         let papaEvent = CalendarEvent(
@@ -64,14 +64,14 @@ final class GezinsGidsTests: XCTestCase {
             memberIDs: [] // Hele gezin
         )
 
-        let lotteFilter = EventScheduleEngine.occurrences(
+        let fienFilter = EventScheduleEngine.occurrences(
             for: day,
             from: [papaEvent, familyEvent],
-            selectedMemberIDs: [lotteID],
+            selectedMemberIDs: [fienID],
             calendar: cal
         )
 
-        XCTAssertEqual(lotteFilter.count, 1)
-        XCTAssertEqual(lotteFilter.first?.event.title, "Gezins-filmavond")
+        XCTAssertEqual(fienFilter.count, 1)
+        XCTAssertEqual(fienFilter.first?.event.title, "Gezins-filmavond")
     }
 }

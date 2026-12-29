@@ -13,7 +13,7 @@ struct PrikbordView: View {
     @State private var newTitle = ""
     @State private var newBody = ""
     @State private var newCategory: NoteCategory = .boodschap
-    @State private var newAuthor = "Noor"
+    @State private var newAuthor = "Yvette"
 
     private let cal = Calendar.dutchMondayFirst
     private let gridColumns = [

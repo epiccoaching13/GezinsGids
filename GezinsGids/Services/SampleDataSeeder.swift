@@ -19,7 +19,7 @@ enum SampleDataSeeder {
             sortOrder: 0
         )
         let mama = FamilyMember(
-            name: "Noor",
+            name: "Yvette",
             role: "Mama",
             channelCode: "KAN. 02",
             colorHex: "#F5C400",
@@ -27,26 +27,26 @@ enum SampleDataSeeder {
             motto: "Hoofdredactie & weekplanning",
             sortOrder: 1
         )
-        let sam = FamilyMember(
-            name: "Sam",
+        let pim = FamilyMember(
+            name: "Pim",
             role: "10 jaar",
             channelCode: "KAN. 03",
             colorHex: "#009B8A",
-            avatarAssetName: "AvatarSam",
+            avatarAssetName: "AvatarPim",
             motto: "Handbal, stripboeken & gitaar",
             sortOrder: 2
         )
-        let lotte = FamilyMember(
-            name: "Lotte",
+        let fien = FamilyMember(
+            name: "Fien",
             role: "8 jaar",
             channelCode: "KAN. 04",
             colorHex: "#D91E78",
-            avatarAssetName: "AvatarLotte",
+            avatarAssetName: "AvatarFien",
             motto: "Tekenen, zwemles & Villa Achterwerk",
             sortOrder: 3
         )
 
-        [papa, mama, sam, lotte].forEach { context.insert($0) }
+        [papa, mama, pim, fien].forEach { context.insert($0) }
 
         let cal = Calendar.dutchMondayFirst
         let today = cal.startOfDay(for: referenceDate)
@@ -63,10 +63,10 @@ enum SampleDataSeeder {
                 startDate: makeDate(dayOffset: 0, hour: 8, minute: 15),
                 endDate: makeDate(dayOffset: 0, hour: 8, minute: 45),
                 location: "OBS De Klimop",
-                notes: "Lotte's gymtas en fruitbakje niet vergeten!",
+                notes: "Fien's gymtas en fruitbakje niet vergeten!",
                 category: .schoolWerk,
                 recurrence: .weekly,
-                memberIDs: [papa.id, sam.id, lotte.id],
+                memberIDs: [papa.id, pim.id, fien.id],
                 isHighlighted: false
             ),
             CalendarEvent(
@@ -77,7 +77,7 @@ enum SampleDataSeeder {
                 notes: "Verzekeringspasje mee",
                 category: .zorg,
                 recurrence: .none,
-                memberIDs: [mama.id, lotte.id],
+                memberIDs: [mama.id, fien.id],
                 isHighlighted: true
             ),
             CalendarEvent(
@@ -88,7 +88,7 @@ enum SampleDataSeeder {
                 notes: "Zaalschoenen, harsvrije handbal en bidon in de tas. Papa rijdt terug.",
                 category: .sport,
                 recurrence: .weekly,
-                memberIDs: [sam.id, papa.id],
+                memberIDs: [pim.id, papa.id],
                 isHighlighted: false
             ),
             CalendarEvent(
@@ -123,7 +123,7 @@ enum SampleDataSeeder {
                 notes: "Nieuwe akkoorden oefenen uit map 2.",
                 category: .schoolWerk,
                 recurrence: .weekly,
-                memberIDs: [sam.id]
+                memberIDs: [pim.id]
             ),
             CalendarEvent(
                 title: "Weekboodschappen & markt",
@@ -145,7 +145,7 @@ enum SampleDataSeeder {
                 notes: "Met kleren zwemmen deze week!",
                 category: .sport,
                 recurrence: .weekly,
-                memberIDs: [lotte.id, mama.id],
+                memberIDs: [fien.id, mama.id],
                 isHighlighted: true
             ),
             CalendarEvent(
@@ -165,7 +165,7 @@ enum SampleDataSeeder {
                 startDate: makeDate(dayOffset: 3, hour: 17, minute: 30),
                 endDate: makeDate(dayOffset: 3, hour: 21, minute: 0),
                 location: "Thuis",
-                notes: "Lotte wil haar nieuwe schilderij laten zien.",
+                notes: "Fien wil haar nieuwe schilderij laten zien.",
                 category: .eten,
                 recurrence: .none,
                 memberIDs: [],
@@ -181,7 +181,7 @@ enum SampleDataSeeder {
                 notes: "Karton, scharen, oude tijdschriften en lijm klaarzetten.",
                 category: .gezin,
                 recurrence: .none,
-                memberIDs: [lotte.id, sam.id, mama.id]
+                memberIDs: [fien.id, pim.id, mama.id]
             ),
 
             // +5 dagen
@@ -193,7 +193,7 @@ enum SampleDataSeeder {
                 notes: "Verzamelen 09:00 bij de sporthal. Papa heeft rijbeurt!",
                 category: .sport,
                 recurrence: .none,
-                memberIDs: [sam.id, papa.id],
+                memberIDs: [pim.id, papa.id],
                 isHighlighted: true
             ),
             CalendarEvent(
@@ -213,12 +213,12 @@ enum SampleDataSeeder {
         // Weekmenu ("Wat eten we?")
         let dishes: [(Int, String, String, String)] = [
             (0, "Pannenkoeken met appel & spek", "Bram", "Met echte schenkstroop!"),
-            (1, "Stamppot boerenkool met rookworst", "Noor", "Vegetarische worst voor Lotte"),
+            (1, "Stamppot boerenkool met rookworst", "Yvette", "Vegetarische worst voor Fien"),
             (2, "Pasta pesto met geroosterde tomaatjes", "Bram", "Snel klaar na zwemles"),
-            (3, "Huisgemaakte lasagne voor Oma & Opa", "Noor", "Grote ovenschaal + salade"),
-            (4, "Frietjes & appelmoes-vrijdag", "Hele Gezin", "Tafel dekken door Sam & Lotte"),
-            (5, "Pompoensoep met vers zuurdesembrood", "Bram", "Lekker warm na het sportveld"),
-            (6, "Zondagse pannenkoekentaart of kliekjes", "Noor", "Koelkast leegmaken")
+            (3, "Huisgemaakte lasagne voor Oma & Opa", "Yvette", "Grote ovenschaal + salade"),
+            (4, "Frietjes & appelmoes-vrijdag", "Hele Gezin", "Tafel dekken door Pim & Fien"),
+            (5, "Pompoensoep met vers zuurdesembrood", "Bram", "Lekker warm na de sporthal"),
+            (6, "Zondagse pannenkoekentaart of kliekjes", "Yvette", "Koelkast leegmaken")
         ]
 
         for (offset, dish, chef, note) in dishes {
@@ -233,12 +233,12 @@ enum SampleDataSeeder {
                 title: "Zwemspullen & kleding voor Diploma B",
                 body: "Lange broek, T-shirt met lange mouwen en waterschoentjes klaarleggen in de gang.",
                 category: .belangrijk,
-                authorName: "Noor",
+                authorName: "Yvette",
                 colorHex: "#E52D27",
                 tiltDegrees: -1.6
             ),
             BulletinNote(
-                title: "Boodschappenlijstje",
+                title: "Boodschappen AH & markt",
                 body: "Havermelk, pannenkoekenmix, boerenkool, 2 kilo appels, stroop, toiletpapier, pindakaas.",
                 category: .boodschap,
                 authorName: "Bram",
@@ -246,10 +246,10 @@ enum SampleDataSeeder {
                 tiltDegrees: 1.4
             ),
             BulletinNote(
-                title: "Fietsband van Sam oppompen",
+                title: "Fietsband van Pim oppompen",
                 body: "Achterband staat zacht — voor de training van vanmiddag even checken!",
                 category: .klusje,
-                authorName: "Sam",
+                authorName: "Pim",
                 colorHex: "#009B8A",
                 tiltDegrees: -0.9
             ),
@@ -257,7 +257,7 @@ enum SampleDataSeeder {
                 title: "Oppas-telefoonnummer: Eva (06-4829...)",
                 body: "Vrijdagavond kan Eva vanaf 19:00 oppassen als we naar de film willen.",
                 category: .memo,
-                authorName: "Noor",
+                authorName: "Yvette",
                 colorHex: "#FCF9F0",
                 tiltDegrees: 1.8
             )

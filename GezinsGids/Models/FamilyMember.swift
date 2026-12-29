@@ -38,8 +38,8 @@ final class FamilyMember {
     static let availableAvatars: [(asset: String, label: String)] = [
         ("AvatarPapa", "Bril & Snor"),
         ("AvatarMama", "Bob & Oorbellen"),
-        ("AvatarSam", "Koptelefoon"),
-        ("AvatarLotte", "Blauwe Bril")
+        ("AvatarPim", "Koptelefoon"),
+        ("AvatarFien", "Blauwe Bril")
     ]
 
     /// Beschikbare VPRO-zeefdrukkleuren voor gezinsleden.

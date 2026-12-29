@@ -29,6 +29,6 @@ Een complete, native iOS-app (**SwiftUI + SwiftData + EventKit + UserNotificatio
 ## Assets (`GezinsGids/Assets.xcassets`)
 - `AppIcon` (1024×1024 RGB PNG — modernistisch 4-kwadrant raster met TV-testbeeldcirkel)
 - `HeroBanner` (Studio Dumbar zeefdruk) & `HeroBannerKlareLijn` (Joost Swarte klare lijn)
-- `AvatarPapa`, `AvatarMama`, `AvatarSam`, `AvatarLotte` (Nano Banana)
+- `AvatarPapa`, `AvatarMama`, `AvatarPim`, `AvatarFien` (Nano Banana)
 - `VignetteKoken`, `VignetteFeest`, `VignetteRustdag` (Nano Banana) & `VignetteSport` (Handbal & Fitness VPRO-zeefdruk)
 - 10 adaptieve VPRO-kleurensets voor zowel **Gids Papier** (Licht) als **Teletekst Nacht** (Donker)

@@ -41,8 +41,8 @@ struct GezinsGidsProvider: TimelineProvider {
             date: date,
             weekNumber: week,
             items: [
-                WidgetBroadcastItem(time: "14:30", title: "Tandarts Lotte", channelColorHex: "#D91E78", memberInitial: "L"),
-                WidgetBroadcastItem(time: "16:45", title: "Handbaltraining D1", channelColorHex: "#009B8A", memberInitial: "S"),
+                WidgetBroadcastItem(time: "14:30", title: "Tandarts Fien", channelColorHex: "#D91E78", memberInitial: "F"),
+                WidgetBroadcastItem(time: "16:45", title: "Handbaltraining D1", channelColorHex: "#009B8A", memberInitial: "P"),
                 WidgetBroadcastItem(time: "19:15", title: "Gezins-filmavond", channelColorHex: "#F26419", memberInitial: "G")
             ],
             dinnerDish: "Pannenkoeken met appel & spek"
