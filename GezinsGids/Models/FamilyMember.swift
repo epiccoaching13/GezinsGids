@@ -36,10 +36,10 @@ final class FamilyMember {
 
     /// Beschikbare VPRO 80s/90s-avatarillustraties (gegenereerd met Nano Banana).
     static let availableAvatars: [(asset: String, label: String)] = [
-        ("AvatarPapa", "Bril & Snor"),
-        ("AvatarMama", "Bob & Oorbellen"),
-        ("AvatarPim", "Koptelefoon"),
-        ("AvatarFien", "Blauwe Bril")
+        ("AvatarPapa", "Bram"),
+        ("AvatarMama", "Yvette"),
+        ("AvatarPim", "Pim"),
+        ("AvatarFien", "Fien")
     ]
 
     /// Beschikbare VPRO-zeefdrukkleuren voor gezinsleden.

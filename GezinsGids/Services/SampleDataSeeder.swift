@@ -11,7 +11,7 @@ enum SampleDataSeeder {
 
         let papa = FamilyMember(
             name: "Bram",
-            role: "Papa",
+            role: "Papa • 49 jaar",
             channelCode: "KAN. 01",
             colorHex: "#1A47B8",
             avatarAssetName: "AvatarPapa",
@@ -20,7 +20,7 @@ enum SampleDataSeeder {
         )
         let mama = FamilyMember(
             name: "Yvette",
-            role: "Mama",
+            role: "Mama • 43 jaar",
             channelCode: "KAN. 02",
             colorHex: "#F5C400",
             avatarAssetName: "AvatarMama",
@@ -38,7 +38,7 @@ enum SampleDataSeeder {
         )
         let fien = FamilyMember(
             name: "Fien",
-            role: "8 jaar",
+            role: "7 jaar",
             channelCode: "KAN. 04",
             colorHex: "#D91E78",
             avatarAssetName: "AvatarFien",
