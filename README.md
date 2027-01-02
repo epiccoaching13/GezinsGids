@@ -9,7 +9,7 @@ Een complete, native iOS-app (**SwiftUI + SwiftData + EventKit + UserNotificatio
 ![GezinsGids Overzicht: Spoorboekje, Maandblad, Prikbord en Teletekst Nacht](docs/overview.png)
 
 ## Belangrijkste functies
-- **Spoorboekje (Gids-tab)**: Dag- en weekoverzicht (maandag t/m zondag, Nederlands ISO-weeknummer) met een knipperende retro **Teletekst-tikker (`P100`)**, wisselbare omslagbanner (**Studio Dumbar zeefdruk** & **Joost Swarte klare lijn**), kanaalfilters per gezinslid en een geïntegreerde **"Wat eten we?"**-balk.
+- **Spoorboekje (Gids-tab)**: Dag- en weekoverzicht (maandag t/m zondag, Nederlands ISO-weeknummer) met een knipperende retro **Teletekst-tikker (`P100`)**, kanaalfilters per gezinslid en een geïntegreerde **"Wat eten we?"**-balk — zonder overbodige omslagbanner zodat vandaag direct zichtbaar is.
 - **Maandblad**: Poster-stijl Nederlands maandoverzicht met zondagen in VPRO Signaalrood, kanaalstippen per gezinslid en direct overzicht van de gekozen dag.
 - **Prikbord**: Villa Achterwerk-geïnspireerd prikbord met gekantelde briefjes (boodschappen, klusjes, memo's, *Let op!*), afvinkfunctie en het complete weekmenu.
 - **Redactie (Gezin & Instellingen)**: Gezinsleden als eigen "omroepkanalen" (`KAN. 01` t/m `KAN. 04`) beheren, wisselen tussen **Gids Papier (Licht)** en **Teletekst Nacht (Donker)**, één-tik synchronisatie met **Apple Agenda (`EventKit`)** en lokale **iPhone-meldingen**.
@@ -28,7 +28,6 @@ Een complete, native iOS-app (**SwiftUI + SwiftData + EventKit + UserNotificatio
 
 ## Assets (`GezinsGids/Assets.xcassets`)
 - `AppIcon` (1024×1024 RGB PNG — modernistisch 4-kwadrant raster met TV-testbeeldcirkel)
-- `HeroBanner` (Studio Dumbar zeefdruk) & `HeroBannerKlareLijn` (Joost Swarte klare lijn)
 - `AvatarPapa` (Bram 49), `AvatarMama` (Yvette 43), `AvatarPim` (Pim 10), `AvatarFien` (Fien 7) — op maat met Nano Banana
 - `VignetteKoken`, `VignetteSport` (Handbal & Fitness), `VignetteFeest`, `VignetteRustdag` — allemaal met Nano Banana
 - 10 adaptieve VPRO-kleurensets voor zowel **Gids Papier** (Licht) als **Teletekst Nacht** (Donker)

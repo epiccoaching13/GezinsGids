@@ -13,8 +13,6 @@ struct SpoorboekjeView: View {
     let onAddEvent: (Date) -> Void
     let onSelectEvent: (CalendarEvent) -> Void
 
-    @AppStorage("vproBannerAsset") private var bannerAsset: String = "HeroBanner"
-    @State private var showCoverBanner = true
     @State private var editingDinner = false
     @State private var dinnerDishDraft = ""
     @State private var dinnerChefDraft = ""
@@ -54,10 +52,6 @@ struct SpoorboekjeView: View {
                             selectedDate = next.occurrenceStart
                             onSelectEvent(next.event)
                         }
-                    }
-
-                    if showCoverBanner {
-                        editorialHeroBanner
                     }
 
                     channelFilterStrip
@@ -120,57 +114,6 @@ struct SpoorboekjeView: View {
 
             VPROTestCardBar(height: 8)
         }
-    }
-
-    // MARK: - Nano Banana Hero Banner
-
-    private var editorialHeroBanner: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            ZStack(alignment: .topTrailing) {
-                Image(bannerAsset)
-                    .resizable()
-                    .scaledToFill()
-                    .frame(height: 150)
-                    .clipped()
-
-                Button {
-                    VPROHaptics.tap()
-                    withAnimation(.easeInOut(duration: 0.2)) {
-                        showCoverBanner = false
-                    }
-                } label: {
-                    Image(systemName: "xmark")
-                        .font(.system(size: 11, weight: .black))
-                        .foregroundStyle(VPROColor.darkInk)
-                        .padding(6)
-                        .background(VPROColor.yellow)
-                        .overlay(Rectangle().stroke(VPROColor.ink, lineWidth: 1.8))
-                }
-                .padding(8)
-            }
-
-            HStack {
-                Text("EDITIE \(DutchDateFormatter.monthYear.string(from: selectedDate).uppercased())")
-                    .font(VPROFont.mono(11, weight: .black))
-                    .foregroundStyle(VPROColor.creamInk)
-                Spacer()
-                Button {
-                    VPROHaptics.tap()
-                    withAnimation(.easeInOut(duration: 0.18)) {
-                        bannerAsset = (bannerAsset == "HeroBanner") ? "HeroBannerKlareLijn" : "HeroBanner"
-                    }
-                } label: {
-                    Text(bannerAsset == "HeroBanner" ? "OMSLAG: DUMBAR ↻" : "OMSLAG: KLARE LIJN ↻")
-                        .font(VPROFont.mono(10, weight: .black))
-                        .foregroundStyle(VPROColor.teletekstYellow)
-                }
-                .buttonStyle(.plain)
-            }
-            .padding(.horizontal, 10)
-            .padding(.vertical, 6)
-            .background(VPROColor.teletekstBlack)
-        }
-        .vproCard(fill: VPROColor.card, shadowOffset: 4)
     }
 
     // MARK: - Channel Filter Strip (Family Members)
@@ -416,13 +359,6 @@ struct SpoorboekjeView: View {
                     .font(VPROFont.mono(13, weight: .black))
                     .foregroundStyle(VPROColor.red)
                 Spacer()
-                if !showCoverBanner {
-                    Button("OMSLAG TONEN") {
-                        withAnimation { showCoverBanner = true }
-                    }
-                    .font(VPROFont.mono(10, weight: .bold))
-                    .foregroundStyle(VPROColor.blue)
-                }
             }
 
             VPROZigZagDivider(color: VPROColor.ink.opacity(0.75))
